@@ -51,7 +51,7 @@ export default function ContactPage() {
                                     <h4 className="text-xl font-black mb-1 tracking-tight">WhatsApp Fast Track</h4>
                                     <p className="text-primary-100 font-bold text-sm mb-4">Instant communication for logistics tracking.</p>
                                     <a
-                                        href="https://wa.me/+447426976269"
+                                        href="https://wa.me/+16832050334"
                                         target="_blank"
                                         rel="noopener noreferrer"
                                         className="inline-flex items-center px-6 py-3 bg-[#25D366] text-white rounded-xl font-black text-base hover:bg-[#128C7E] transition-all shadow-lg active:scale-95"
