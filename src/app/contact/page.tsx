@@ -36,7 +36,7 @@ export default function ContactPage() {
                                 </div>
                                 <div className="overflow-hidden">
                                     <h4 className="text-xl font-black text-secondary-900 mb-1">Email Support</h4>
-                                    <p className="text-secondary-800 font-bold text-sm mb-2">For technical and analytical documentation.</p>
+                                    <p className="text-secondary-800 font-bold text-sm mb-2">For technical and analytical documentation .</p>
                                     <a href="mailto:greymarketpeptides@gmail.com" className="text-primary-700 font-extrabold text-base md:text-lg hover:underline decoration-2 underline-offset-4 wrap-break-word">
                                         greymarketpeptides@gmail.com
                                     </a>
